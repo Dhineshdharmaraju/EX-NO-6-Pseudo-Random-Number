@@ -41,7 +41,7 @@ int main()
 
 # OUTPUT:
 
-![Uploading OUTPUT.png…]()
+<img width="1476" height="510" alt="OUTPUT" src="https://github.com/user-attachments/assets/d16727ee-cb1a-4b12-ba31-1a6875fcf405" />
 
 
 # RESULT:
